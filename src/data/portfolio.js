@@ -51,7 +51,7 @@ export const projects = [
     githubUrl: "https://github.com/Alok-kumar-priyadarshi/MultiRAG",
   },
   {
-    id: 3,
+    id: 4,
     title: "AI-Interview-Platform",
     description:
       "Practice mock interviews with an AI interviewer that talks to you. Upload your resume → get a tailored interview → answer by voice or text → receive a scored report with strengths, weaknesses, and a personalized plan.",
@@ -59,5 +59,15 @@ export const projects = [
     image:"https://raw.githubusercontent.com/Alok-kumar-priyadarshi/AI-Interview-Platform/refs/heads/main/images/dashboard.png",
     liveUrl: "https://ai-interview-platform-eosin.vercel.app/",
     githubUrl: "https://github.com/Alok-kumar-priyadarshi/AI-Interview-Platform",
+  },
+  {
+    id: 5,
+    title: "GYM-Vision-AI",
+    description:
+      "Developed an AI-powered fitness coaching platform featuring real-time pose tracking for 25+ exercises using MediaPipe, with AI-based workout planning and exercise form validation.",
+    tech: ["React.js","FastAPI","GROQ","PostgreSQL"],
+    image:"https://raw.githubusercontent.com/Alok-kumar-priyadarshi/GYMVisionAI/refs/heads/main/images/image5.png",
+    liveUrl: "https://gym-vision-ai-ten.vercel.app/",
+    githubUrl: "https://github.com/Alok-kumar-priyadarshi/GYMVisionAI",
   },
 ];
